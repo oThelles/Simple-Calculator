@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <section class="content">
+            <section class="calculadora">
+                <span id="display"></span>
+                <section class="teclado">
+                    <div class="buttons-numbers">
+                        <button onclick="addCaractere('1')">1</button>
+                        <button onclick="addCaractere('2')">2</button>
+                        <button onclick="addCaractere('3')">3</button>
+                        <button onclick="addCaractere('4')">4</button>
+                        <button onclick="addCaractere('5')">5</button>
+                        <button onclick="addCaractere('6')">6</button>
+                        <button onclick="addCaractere('7')">7</button>
+                        <button onclick="addCaractere('8')">8</button>
+                        <button onclick="addCaractere('9')">9</button>
+                        <button id="btn-zero" onclick="addCaractere('0')">0</button>
+                        <button onclick="addCaractere('.')">.</button>
+                    </div>
+                    <div class="buttons-operations">
+                        <button onclick="addCaractere('/')">/</button>
+                        <button onclick="addCaractere('*')">*</button>
+                        <button onclick="addCaractere('-')">-</button>
+                        <button onclick="addCaractere('+')">+</button>
+                    </div>
+                    <div class="special-buttons">
+                        <button onclick="limparDisplay()" id="limpar">C</button>
+                        <button onclick="apagarUm()" id="excluir">⌫</button>
+                        <button id="btn-result" onclick="calcular()">=</button>
+                    </div>
+                </section>
+            </section>
+        </section>
+    </main>
+</body>
+</html>
